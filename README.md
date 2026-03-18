@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hello!
+
+My name is Jaymes, and I try my best to program properly.
+<br>
+You'll obviously find my projects here, but as this is my new main account, I will post more serious repos here...
 
 <!--
 **drtyweasl/drtyweasl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
